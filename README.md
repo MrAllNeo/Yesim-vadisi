@@ -15,6 +15,13 @@ Mayaların tapınaklarından esinlenen bir ormanda geçen, çevrimdışı Androi
 - Kelebek 760 ms boyunca kanat çırparak kavisli bir yol izler. Matkap taşıyorsa hedefe ulaştığında çalıştırır.
 - Daha az parçacık ve hareket için **Ayarlar → Hafif animasyon** seçeneğini aç.
 
+## Oyundan görüntüler
+
+<p>
+  <img src="screens/oyun.png" alt="8 × 9 taşlı ilk avlu ve bölüm hedefleri" width="300">
+  <img src="screens/harita.png" alt="Güneş Kapısı bölge haritası" width="300">
+</p>
+
 ## Oyun
 
 - 200 bölüm, 20 çift aşamalı final, 220 tahta, 12 şekil ve 20 bölge. Gündüz ve gece çizimleri ile iki özgün müzik dönüşümlü kullanılır. Taşlar her yeni tahtada rastgele dağılır. Hedef, şekil ve engel düzeni bölümden gelir.
