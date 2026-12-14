@@ -1,0 +1,18 @@
+# Private signing material and local builds
+*.p12
+*.jks
+*.key
+*.keystore
+*.pem
+password.txt
+*.idsig
+*.zip
+.env*
+local.properties
+build/
+out/
+.gradle/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
