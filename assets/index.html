@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<script>
+document.documentElement.style.fontSize=Math.min(innerWidth/100,innerHeight*.00585,6.4)+'px';
+if(location.hash==='#lite')document.documentElement.className='lite';
+</script><title>Yeşim Vadisi</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="app">
+<div id="valley"></div><div id="light"></div><div id="dust"></div>
+<section id="map">
+<header><button class="round" data-act="help" aria-label="Nasıl oynanır?">?</button><div class="logo">Yeşim Vadisi</div><button data-act="settings" class="round" aria-label="Ayarlar" data-icon="settings"></button></header>
+<button data-act="album" id="album" class="bar"></button><div id="route"></div>
+<footer class="bar"><button class="round" id="prev" data-act="prev" data-icon="back" aria-label="Önceki bölge"></button><div class="chapter"><small id="region"></small><strong id="land"></strong><div id="dots"></div></div><button class="round" id="next" data-act="next" data-icon="next" aria-label="Sonraki bölge"></button></footer>
+</section>
+<section id="game" hidden>
+<header><button class="round" data-act="map" aria-label="Harita" data-icon="map"></button><div class="level"><small id="place"></small><strong id="level"></strong></div><button class="round" data-act="settings" data-icon="settings" aria-label="Ayarlar"></button></header>
+<div id="panel"><div id="goals" class="bar"></div><div id="meter"><i></i></div></div>
+<button id="record" data-act="record"><span id="points"></span><span id="turns"></span></button><div id="case"><div id="board"><canvas id="base"></canvas><canvas id="model"></canvas><canvas id="fx"></canvas></div></div>
+<div id="burst"></div><div id="caption"></div>
+<nav><button data-act="sun" id="sun"><b>☀</b><span id="charge"></span></button><button data-act="help" data-icon="book">Rehber</button><button data-act="hint" data-icon="bulb">İpucu</button><button data-act="mix" data-icon="mix">Karıştır</button></nav>
+</section>
+<div id="veil" hidden><article class="bar" id="dialog"></article></div>
+<div id="toast" hidden></div>
+</main><audio id="music" src="dawn.ogg" loop preload="auto"></audio>
+<script src="engine.js"></script><script src="jewels.js"></script><script src="magic.js"></script><script src="game.js"></script>
+</body></html>
